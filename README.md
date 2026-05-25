@@ -16,7 +16,7 @@ When the repository is fully populated, you can expect to find:
 * **Final Projects:** The complete source code for the capstone projects detailed in Chapter 8.
 
 ## 📚 About the Book
-*(You can add a short paragraph here explaining your book in English or Persian, and optionally add a link to where people can buy or download it.)*
+*intelligence, tailored for researchers, developers, and tech enthusiasts. Starting from the foundational principles of quantum mechanics and classical machine learning, it progressively explores advanced topics such as quantum neural networks, variational circuits, and algorithmic implementations using modern frameworks like Qiskit, Cirq, and PennyLane. Whether you are taking your first steps into quantum computing or looking to build practical, code-driven QML models, this guide serves as your essential roadmap.*
 
 **Table of Contents Overview:**
 1. Introduction to ML and Quantum Computing
