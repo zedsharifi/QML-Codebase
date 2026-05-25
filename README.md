@@ -1,2 +1,35 @@
-# QML-Codebase
-Official companion repository for the book "Quantum Machine Learning". It will contain selected practical projects and code implementations of key Quantum Machine Learning (QML) concepts discussed in the book.
+# Quantum Machine Learning: Book Companion Code 📖⚛️
+
+Welcome to the official GitHub repository for the book **"[Insert Book Title Here]"**. 
+
+This repository is designed to bridge the gap between theory and practice by providing code implementations for the concepts discussed in the book. 
+
+## 🚧 Repository Status: Work in Progress
+**Please note: We are currently in the process of uploading the source code.** The codes for the final projects and selected chapters are being refined and will be added here soon. Check back regularly for updates!
+
+## 🎯 What to Expect
+While the book provides a comprehensive theoretical overview of Quantum Mechanics, Classical Machine Learning, and Quantum Machine Learning (QML), **this repository focuses on a curated selection of practical models.** We prioritize quality and applicability, meaning we will provide code for the most impactful algorithms and projects rather than every single theoretical concept mentioned in the text. 
+
+When the repository is fully populated, you can expect to find:
+* **Selected QML Algorithms:** Code for specific algorithms discussed in Chapter 5.
+* **Framework Tutorials:** Practical snippets using frameworks like Qiskit (Chapter 7).
+* **Final Projects:** The complete source code for the capstone projects detailed in Chapter 8.
+
+## 📚 About the Book
+*(You can add a short paragraph here explaining your book in English or Persian, and optionally add a link to where people can buy or download it.)*
+
+**Table of Contents Overview:**
+1. Introduction to ML and Quantum Computing
+2. Fundamentals of Quantum Computing
+3. Quantum Algorithms
+4. Classical Machine Learning
+5. Quantum Machine Learning
+6. The Landscape and Applications of QML
+7. QML Tools and Frameworks 
+8. Projects and Exercises
+
+## 🛠️ Prerequisites (Coming Soon)
+Once the codes are uploaded, this section will outline the required tools, libraries (such as `qiskit`, `pennylane`, `numpy`), and environment setups needed to run the Jupyter Notebooks and Python scripts successfully.
+
+## 📄 License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
