@@ -1,6 +1,6 @@
 # Quantum Machine Learning: Book Companion Code 📖⚛️
 
-Welcome to the official GitHub repository for the book **"[Insert Book Title Here]"**. 
+Welcome to the official GitHub repository for the book **"Quantum Machine Learning"**. 
 
 This repository is designed to bridge the gap between theory and practice by providing code implementations for the concepts discussed in the book. 
 
